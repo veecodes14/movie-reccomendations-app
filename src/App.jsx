@@ -1,7 +1,6 @@
 import React, { use } from "react";
 import { useEffect, useState } from "react";
 import Search from "./components/Search.jsx";
-import { set } from "mongoose";
 import Spinner from "./components/Spinner.jsx";
 import MovieCard from "./components/MovieCard.jsx";
 import { useDebounce } from "react-use";
